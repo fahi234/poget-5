@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- Navbar -->
+<div class="navbar bg-red-100 shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a href="index.Html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="product.html">product</a></li>
+         <li><a href="services.html">Services</a></li>
+         <li><a href="blog.html">Blog</a></li>
+        <li><a href="contatc.html">Contatc</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl">Tree  Plantison </a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+       <li><a href="index.Html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="product.html">product</a></li>
+         <li><a href="services.html">Services</a></li>
+         <li><a href="blog.html">Blog</a></li>
+        <li><a href="contatc.html">Contatc</a></li>
+    </ul>
+  </div>
+  
+</div>
+
+  <!-- nav and -->
+    <section class="max-w-6xl mx-auto py-10 px-6">
+        <h2 class="text-3xl font-bold mb-6">🪴 Shop by Category</h2>
+
+        <div class="flex flex-wrap gap-3">
+            <button class="px-4 py-2 bg-green-600 text-white rounded-full hover:bg-green-700">Indoor</button>
+            <button class="px-4 py-2 bg-green-100 text-green-700 rounded-full hover:bg-green-200">Outdoor</button>
+            <button class="px-4 py-2 bg-green-100 text-green-700 rounded-full hover:bg-green-200">Bonsai</button>
+            <button class="px-4 py-2 bg-green-100 text-green-700 rounded-full hover:bg-green-200">Succulents</button>
+            <button class="px-4 py-2 bg-green-100 text-green-700 rounded-full hover:bg-green-200">Air Purifying</button>
+        </div>
+    </section>
+
+    <!-- PRODUCT GRID -->
+    <section class="max-w-6xl mx-auto py-6 px-6">
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- PRODUCT CARD 1 -->
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-4">
+                <img src="https://images.pexels.com/photos/4507717/pexels-photo-4507717.jpeg"
+                     class="w-full h-56 object-cover rounded-lg mb-4" alt="">
+                
+                <div class="flex justify-between items-start">
+                    <h3 class="text-xl font-semibold">Snake Plant</h3>
+                    <button class="text-gray-500 hover:text-red-500 text-2xl">♡</button>
+                </div>
+
+                <p class="text-green-700 font-bold mt-1">$18.00</p>
+
+                <p class="text-gray-600 mt-2 text-sm">
+                    A hardy indoor plant known for air purification.
+                </p>
+
+                <div class="mt-3">
+                    <span class="px-3 py-1 text-sm rounded-full bg-green-100 text-green-700">
+                        Care: Easy
+                    </span>
+                </div>
+            </div>
+
+            <!-- PRODUCT CARD 2 -->
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-4">
+                <img src="https://images.pexels.com/photos/6208083/pexels-photo-6208083.jpeg"
+                     class="w-full h-56 object-cover rounded-lg mb-4" alt="">
+                
+                <div class="flex justify-between items-start">
+                    <h3 class="text-xl font-semibold">Bonsai Ficus</h3>
+                    <button class="text-gray-500 hover:text-red-500 text-2xl">♡</button>
+                </div>
+
+                <p class="text-green-700 font-bold mt-1">$35.00</p>
+
+                <p class="text-gray-600 mt-2 text-sm">
+                    A beautiful miniature tree perfect for indoor decor.
+                </p>
+
+                <div class="mt-3">
+                    <span class="px-3 py-1 text-sm rounded-full bg-yellow-100 text-yellow-700">
+                        Care: Medium
+                    </span>
+                </div>
+            </div>
+
+            <!-- PRODUCT CARD 3 -->
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-4">
+                <img src="https://images.pexels.com/photos/6208089/pexels-photo-6208089.jpeg"
+                     class="w-full h-56 object-cover rounded-lg mb-4" alt="">
+                
+                <div class="flex justify-between items-start">
+                    <h3 class="text-xl font-semibold">Aloe Vera</h3>
+                    <button class="text-gray-500 hover:text-red-500 text-2xl">♡</button>
+                </div>
+
+                <p class="text-green-700 font-bold mt-1">$12.00</p>
+
+                <p class="text-gray-600 mt-2 text-sm">
+                    A succulent plant known for skin-healing properties.
+                </p>
+
+                <div class="mt-3">
+                    <span class="px-3 py-1 text-sm rounded-full bg-red-100 text-red-700">
+                        Care: Hard
+                    </span>
+                </div>
+            </div>
+
+            <!-- PRODUCT CARD 4 -->
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-4">
+                <img src="https://images.pexels.com/photos/4751975/pexels-photo-4751975.jpeg"
+                     class="w-full h-56 object-cover rounded-lg mb-4" alt="">
+                
+                <div class="flex justify-between items-start">
+                    <h3 class="text-xl font-semibold">ZZ Plant</h3>
+                    <button class="text-gray-500 hover:text-red-500 text-2xl">♡</button>
+                </div>
+
+                <p class="text-green-700 font-bold mt-1">$20.00</p>
+
+                <p class="text-gray-600 mt-2 text-sm">
+                    Very low-maintenance indoor plant with shiny leaves.
+                </p>
+
+                <div class="mt-3">
+                    <span class="px-3 py-1 text-sm rounded-full bg-green-100 text-green-700">
+                        Care: Easy
+                    </span>
+                </div>
+            </div>
+
+            <!-- PRODUCT CARD 5 -->
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-4">
+                <img src="https://images.pexels.com/photos/4505169/pexels-photo-4505169.jpeg"
+                     class="w-full h-56 object-cover rounded-lg mb-4" alt="">
+                
+                <div class="flex justify-between items-start">
+                    <h3 class="text-xl font-semibold">Peace Lily</h3>
+                    <button class="text-gray-500 hover:text-red-500 text-2xl">♡</button>
+                </div>
+
+                <p class="text-green-700 font-bold mt-1">$22.00</p>
+
+                <p class="text-gray-600 mt-2 text-sm">
+                    Air-purifying indoor plant with elegant white blooms.
+                </p>
+
+                <div class="mt-3">
+                    <span class="px-3 py-1 text-sm rounded-full bg-yellow-100 text-yellow-700">
+                        Care: Medium
+                    </span>
+                </div>
+            </div>
+
+            <!-- PRODUCT CARD 6 -->
+            <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-4">
+                <img src="asst/pic 3.jpg"
+                     class="w-full h-56 object-cover rounded-lg mb-4" alt="">
+                
+                <div class="flex justify-between items-start">
+                    <h3 class="text-xl font-semibold">Cactus Mini Set</h3>
+                    <button class="text-gray-500 hover:text-red-500 text-2xl">♡</button>
+                </div>
+
+                <p class="text-green-700 font-bold mt-1">$15.00</p>
+
+                <p class="text-gray-600 mt-2 text-sm">
+                    A cute set of mini cactus plants for desks or shelves.
+                </p>
+
+                <div class="mt-3">
+                    <span class="px-3 py-1 text-sm rounded-full bg-green-100 text-green-700">
+                        Care: Easy
+                    </span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+   <!-- footer -->
+    <footer class="footer sm:footer-horizontal footer-center bg-red-300 text-base-content p-4">
+  <aside>
+    <p>Copyright © {new Date().getFullYear()} - All right reserved by ACME Industries Ltd</p>
+  </aside>
+</footer>
+    <!-- footer and -->
+  
+</body>
+</html>
